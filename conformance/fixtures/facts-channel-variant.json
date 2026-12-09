@@ -22,7 +22,7 @@
       "limits.freePaging.flows": {
         "value": 5,
         "unit": "次",
-        "source": "platform-default:LicenseHub 新设备默认授予的采集流程次数（采集与 Excel 填充翻页共享，实际以服务端授予为准）",
+        "source": "platform-default:LicenseHub 新设备默认授予 5 次（采集与 Excel 填充翻页共享，实际以服务端账本为准；新任务须取得服务端开始回执，断网和重装不增加额度）",
         "effectiveFromVersion": "2.0.0"
       },
       "pricing.pro.monthly": {
@@ -94,7 +94,7 @@
         }
       },
       "features.autoPaging": {
-        "default": "免费翻页确认开始扣1次，开始后不退还；同任务继续、切换和重复输出不再扣费。"
+        "default": "在线免费翻页确认开始扣1次，须取得 LicenseHub 开始回执；断网时本地余额缓存不能放行，重装不重置账本。同任务继续、切换和重复输出不再扣费。"
       },
       "features.localProcessing": {
         "default": "采集、预览与导出默认在浏览器本地完成。"
@@ -136,7 +136,7 @@
       "text": "免费翻页开始扣1次，失败不退；同任务继续、切换与输出不重扣。手动采集区分权限核验、翻页、加载核对、读取和保存。续费后进账户或使用在线 Pro 核验，不申请通知、不登记 Push；离线 Pro 按文件日期使用。",
       "detail": "手动采集按实际进度显示权限核验、翻页、等待网页加载核对新页、读取、保存和等待用户翻页；保存后静态等页。转自动填后续页数；结果可跨标签及重启恢复输出，续采仍需原标签。Pro沿用微信/支付宝人工付款激活；在线旧码由本机强身份与实际绑定核验服务端日期，失败不转扣免费。扩展不申请通知权限、不登记 Push。赠额仅复核原未到账机会，无套餐、凭证或补充说明表单。"
     },
-    "contentRevision": "content-4f7774f7a474",
+    "contentRevision": "content-132c136b9a47",
     "sha256": null
   },
   "context": {

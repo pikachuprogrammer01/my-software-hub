@@ -5,26 +5,26 @@
     {
       "site": "products/table-flow/usage-guide.md",
       "source": "table-flow/docs/USAGE_GUIDE.md",
-      "syncedAt": "2026-11-23",
-      "siteSha256": "642f2fa5d2b0f8e3002f85442c7f991bf0d8e83f28b8fe657bc7dd12f5000c56",
-      "sourceSha256": "642f2fa5d2b0f8e3002f85442c7f991bf0d8e83f28b8fe657bc7dd12f5000c56",
-      "verificationNote": "逐字同步 TableFlow 2.1.0 文档，核对源文件与镜像 SHA-256。"
+      "syncedAt": "2026-12-09",
+      "siteSha256": "598902e524fd75a20543e801278bd81adccc06db6989812ff67ef96ca574c4b1",
+      "sourceSha256": "598902e524fd75a20543e801278bd81adccc06db6989812ff67ef96ca574c4b1",
+      "verificationNote": "逐字同步 TableFlow 2.1.1 文档，核对源文件与镜像 SHA-256。"
     },
     {
       "site": "products/table-flow/privacy.md",
       "source": "table-flow/docs/PRIVACY_POLICY.md",
-      "syncedAt": "2026-11-23",
-      "siteSha256": "d924a00b9a8e0e8184eb556df3efaebea9151adc61c8cbc14e8e7a93d5fbeda2",
-      "sourceSha256": "d924a00b9a8e0e8184eb556df3efaebea9151adc61c8cbc14e8e7a93d5fbeda2",
-      "verificationNote": "逐字同步 TableFlow 2.1.0 文档，核对源文件与镜像 SHA-256。"
+      "syncedAt": "2026-12-09",
+      "siteSha256": "010a8c52f1f359dc7ffffc81710f0842078952624b6fa9ebce33f3bc3be48f80",
+      "sourceSha256": "010a8c52f1f359dc7ffffc81710f0842078952624b6fa9ebce33f3bc3be48f80",
+      "verificationNote": "逐字同步 TableFlow 2.1.1 文档，核对源文件与镜像 SHA-256。"
     },
     {
       "site": "products/table-flow/device-fingerprint.md",
       "source": "table-flow/docs/DEVICE_FINGERPRINT_DISCLOSURE.md",
-      "syncedAt": "2026-11-23",
-      "siteSha256": "32f167872b27c39d20ead1f0b63d0f2f52a9859f89fafc9a20d2717de3ab25c7",
-      "sourceSha256": "32f167872b27c39d20ead1f0b63d0f2f52a9859f89fafc9a20d2717de3ab25c7",
-      "verificationNote": "逐字同步 TableFlow 2.1.0 文档，核对源文件与镜像 SHA-256。"
+      "syncedAt": "2026-12-09",
+      "siteSha256": "e0dcf8479d3d1cb93fe875e805eae588a7222828762b1f4aec1f8a65772fb703",
+      "sourceSha256": "e0dcf8479d3d1cb93fe875e805eae588a7222828762b1f4aec1f8a65772fb703",
+      "verificationNote": "逐字同步 TableFlow 2.1.1 文档，核对源文件与镜像 SHA-256。"
     }
   ]
 }
