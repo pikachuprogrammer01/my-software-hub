@@ -13,11 +13,11 @@
     },
     "table-flow": {
       "product": "table-flow",
-      "version": "2.1.0",
-      "url": "https://gitee.com/pikachuprogrammer01/my-software-releases/releases/download/table-flow-v2.1.0/table-flow-v2.1.0.zip",
+      "version": "2.1.2",
+      "url": "https://gitee.com/pikachuprogrammer01/my-software-releases/releases/download/table-flow-v2.1.2/table-flow-v2.1.2.zip",
       "urls": null,
-      "notes": "v2.1.0：新增手动翻页采集与 Excel 网页填充逐页确认，支持自动/手动切换、安全续采及跨标签、重启恢复结果；免费翻页在任务开始时扣1次，开始后不退，同任务继续、切换和重复输出不重扣；完善在线续费核验、离线激活和额度显示，优化设置与大表统计，修复误覆盖、末页漏采及取消后残留遮罩。",
-      "fetchedAt": "2026-11-24T12:40:04.749Z"
+      "notes": "v2.1.2：修复部分页面样式下虚拟滚动可能漏行或无法完成；离线激活页面仍可查看和复制在线设备码。",
+      "fetchedAt": "2026-12-12T10:21:55.911Z"
     },
     "auto-clicker-mac": {
       "product": "auto-clicker-mac",
