@@ -1,6 +1,6 @@
 # 设备特征采集披露（Device Fingerprint Disclosure）
 
-- 适用版本：TableFlow v2.1.2
+- 适用版本：TableFlow v2.1.3
 - 最近更新：2026-12-09（补充 TFOL v3 软件密钥申请与本机次数额度）
 - 关联文档：[隐私政策](https://hub.pikachu01.me/table-flow/privacy) §3.2、开发仓 `docs/client-integration.md` §14
 
