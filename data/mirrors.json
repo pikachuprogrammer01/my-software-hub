@@ -6,9 +6,9 @@
       "site": "products/table-flow/usage-guide.md",
       "source": "table-flow/docs/USAGE_GUIDE.md",
       "syncedAt": "2026-12-15",
-      "siteSha256": "d448b4dc02a44b7d1e2343ed1c345c5892839ed41eaaae08a74ddb639b57f61c",
-      "sourceSha256": "d448b4dc02a44b7d1e2343ed1c345c5892839ed41eaaae08a74ddb639b57f61c",
-      "verificationNote": "逐字同步 TableFlow v2.1.3 使用指南，涵盖离线解绑与翻页采集修复，并核对源文件与镜像 SHA-256。"
+      "siteSha256": "ca34eadf53c2bf248e15546e511b32f800b22f11d6337a353ced51118a97e87c",
+      "sourceSha256": "ca34eadf53c2bf248e15546e511b32f800b22f11d6337a353ced51118a97e87c",
+      "verificationNote": "逐字同步 TableFlow v2.1.3 使用指南，涵盖离线解绑、虚拟滚动与旧任务续采修复，并核对源文件与镜像 SHA-256。"
     },
     {
       "site": "products/table-flow/privacy.md",
