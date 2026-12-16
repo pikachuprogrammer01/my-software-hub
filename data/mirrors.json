@@ -6,9 +6,9 @@
       "site": "products/table-flow/usage-guide.md",
       "source": "table-flow/docs/USAGE_GUIDE.md",
       "syncedAt": "2026-12-16",
-      "siteSha256": "e5ab8a40c601515f1abb3ded3b736ad7e82e0c1ef42a1aee815ba29268a66b6d",
-      "sourceSha256": "e5ab8a40c601515f1abb3ded3b736ad7e82e0c1ef42a1aee815ba29268a66b6d",
-      "verificationNote": "逐字同步 TableFlow v2.1.3 使用指南，新增安装、采集导出、翻页恢复、网页填充、订阅激活与离线转在线授权流程图，并核对源文件与镜像 SHA-256。"
+      "siteSha256": "dc0df204db327bdc319b4eceb0be6c11c9bb288620eb2858749d970f0408bf50",
+      "sourceSha256": "dc0df204db327bdc319b4eceb0be6c11c9bb288620eb2858749d970f0408bf50",
+      "verificationNote": "逐字同步开发者反馈步骤，补充 TF Debug 独立手动选表、快照和行着色核对、保留现场复现及调试报告导出；同步两张真实网页操作标注截图并核对 SHA-256。"
     },
     {
       "site": "products/table-flow/privacy.md",
