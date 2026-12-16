@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="216" viewBox="0 0 960 216" role="img" aria-labelledby="title desc">
+  <title id="title">Excel 填充网页五步流程</title>
+  <desc id="desc">选择 Excel 工作表与范围，选择网页目标，检查字段映射，逐行填充并核对网站结果。</desc>
+  <rect width="960" height="216" rx="20" fill="#f5f8ff"/>
+  <text x="32" y="38" font-family="system-ui, sans-serif" font-size="21" font-weight="700" fill="#182b52">把 Excel 数据写入网页：先核对映射，再运行</text>
+  <g font-family="system-ui, sans-serif">
+    <rect x="26" y="63" width="165" height="105" rx="13" fill="#fff" stroke="#bfd0f5" stroke-width="2"/>
+    <circle cx="51" cy="89" r="16" fill="#2864dc"/><text x="51" y="95" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">1</text>
+    <text x="76" y="95" font-size="16" font-weight="700" fill="#182b52">导入 Excel</text><text x="43" y="132" font-size="13" fill="#455979">选工作表与行列范围</text>
+    <path d="M195 115h17m-7-7 7 7-7 7" fill="none" stroke="#7893c7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="218" y="63" width="165" height="105" rx="13" fill="#fff" stroke="#bfd0f5" stroke-width="2"/>
+    <circle cx="243" cy="89" r="16" fill="#2864dc"/><text x="243" y="95" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">2</text>
+    <text x="268" y="95" font-size="16" font-weight="700" fill="#182b52">选择网页目标</text><text x="235" y="132" font-size="13" fill="#455979">点选要写入的控件</text>
+    <path d="M387 115h17m-7-7 7 7-7 7" fill="none" stroke="#7893c7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="410" y="63" width="165" height="105" rx="13" fill="#fff" stroke="#bfd0f5" stroke-width="2"/>
+    <circle cx="435" cy="89" r="16" fill="#2864dc"/><text x="435" y="95" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">3</text>
+    <text x="460" y="95" font-size="16" font-weight="700" fill="#182b52">检查映射</text><text x="427" y="132" font-size="13" fill="#455979">对照字段、当前值与状态</text>
+    <path d="M579 115h17m-7-7 7 7-7 7" fill="none" stroke="#7893c7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="602" y="63" width="165" height="105" rx="13" fill="#fff" stroke="#bfd0f5" stroke-width="2"/>
+    <circle cx="627" cy="89" r="16" fill="#2864dc"/><text x="627" y="95" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">4</text>
+    <text x="652" y="95" font-size="16" font-weight="700" fill="#182b52">逐行填充</text><text x="619" y="132" font-size="13" fill="#455979">观察成功行与暂停原因</text>
+    <path d="M771 115h17m-7-7 7 7-7 7" fill="none" stroke="#7893c7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="794" y="63" width="140" height="105" rx="13" fill="#fff" stroke="#bfd0f5" stroke-width="2"/>
+    <circle cx="819" cy="89" r="16" fill="#2864dc"/><text x="819" y="95" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">5</text>
+    <text x="844" y="95" font-size="16" font-weight="700" fill="#182b52">网站核对</text><text x="811" y="132" font-size="13" fill="#455979">按站点规则保存</text>
+  </g>
+  <text x="480" y="197" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#70819f">流程示意 · TableFlow 写入字段，不替网站提交或确认业务记录</text>
+</svg>

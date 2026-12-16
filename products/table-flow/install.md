@@ -22,6 +22,8 @@ description: "Edge 商店、Chrome 商店与压缩包三条安装通道、环境
 
 > Chrome 与 Edge 用户使用对应商店通道；360 极速等其他兼容 Chromium 浏览器使用压缩包通道。
 
+![流程示意：商店版直接安装并自动更新；压缩包版解压固定目录后加载，更新时覆盖原目录并重载](/assets/table-flow/how-to/install-flow.svg)
+
 ## 环境要求
 
 - Chromium 内核浏览器：Chrome / Edge / 360 极速等
@@ -35,7 +37,7 @@ description: "Edge 商店、Chrome 商店与压缩包三条安装通道、环境
 2. **解压到一个固定目录**，后续更新覆盖该目录，保留浏览器中的同一扩展身份与本地任务
 3. 地址栏输入 `chrome://extensions/` 回车
 4. 开启右上角「开发者模式」
-5. 点击「加载已解压的扩展程序」，选择第 2 步的解压目录
+5. 点击「加载已解压的扩展程序」，选择解压后的 **`dist-chrome/` 目录**（目录内应直接包含 `manifest.json`，不要选择外层文件夹）
 
 ## 验证安装
 

@@ -50,7 +50,7 @@
         "source": "client-manifest:minimum_chrome_version 与 docs/BROWSER_BUILD_RELEASE_MATRIX.md"
       },
       "download.zipUrl": {
-        "value": "https://gitee.com/pikachuprogrammer01/my-software-releases/releases/download/table-flow-v2.1.2/table-flow-v2.1.2.zip",
+        "value": "https://gitee.com/pikachuprogrammer01/my-software-releases/releases/download/table-flow-v2.1.3/table-flow-v2.1.3.zip",
         "effectiveFromVersion": "1.0.0",
         "source": "release-repo:table-flow/update.json"
       },
@@ -75,8 +75,8 @@
         "effectiveFromVersion": "2.0.4"
       },
       "version.current": {
-        "value": "2.1.2",
-        "effectiveFromVersion": "2.1.2",
+        "value": "2.1.3",
+        "effectiveFromVersion": "2.1.3",
         "source": "release-repo"
       }
     },
@@ -133,7 +133,7 @@
       "text": "<b>加粗</b> 更新说明",
       "detail": "虚拟表按视口新行连续渲染后再继续读取；等待超时保留已读数据和滚动位置并标记未完成，兼容部分样式把零高度末尾占位行撑高。离线激活页顶部仍显示在线设备码，加载失败可单独重试，不影响离线申请。"
     },
-    "contentRevision": "content-bd0df020e843",
+    "contentRevision": "content-d639215e25f2",
     "sha256": null
   },
   "context": {

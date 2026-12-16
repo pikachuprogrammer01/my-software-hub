@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="218" viewBox="0 0 960 218" role="img" aria-labelledby="title desc">
+  <title id="title">TableFlow 安装和更新方式</title>
+  <desc id="desc">商店安装由浏览器自动更新；压缩包安装需要覆盖原目录并在扩展管理页重载。</desc>
+  <rect width="960" height="218" rx="20" fill="#f5f8ff"/>
+  <text x="32" y="39" font-family="system-ui, sans-serif" font-size="21" font-weight="700" fill="#182b52">先选安装渠道，更新方式也随渠道不同</text>
+  <rect x="32" y="61" width="426" height="126" rx="14" fill="#fff" stroke="#bfd0f5" stroke-width="2"/>
+  <circle cx="65" cy="94" r="17" fill="#2864dc"/><text x="65" y="100" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#fff">1</text>
+  <text x="94" y="100" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#182b52">Chrome / Edge 商店</text>
+  <text x="55" y="135" font-family="system-ui, sans-serif" font-size="15" fill="#455979">打开对应商店 → 添加扩展 → 浏览器自动更新</text>
+  <text x="55" y="164" font-family="system-ui, sans-serif" font-size="14" fill="#627697">不需要开发者模式或手动重载</text>
+  <rect x="502" y="61" width="426" height="126" rx="14" fill="#fff" stroke="#bfd0f5" stroke-width="2"/>
+  <circle cx="535" cy="94" r="17" fill="#2864dc"/><text x="535" y="100" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#fff">2</text>
+  <text x="564" y="100" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#182b52">压缩包 / 离线部署</text>
+  <text x="525" y="135" font-family="system-ui, sans-serif" font-size="15" fill="#455979">下载并解压 → 加载固定目录 → 更新时覆盖并重载</text>
+  <text x="525" y="164" font-family="system-ui, sans-serif" font-size="14" fill="#627697">保留原目录与扩展身份，更新后刷新业务网页</text>
+  <text x="480" y="210" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#70819f">流程示意 · 具体入口名称以浏览器界面为准</text>
+</svg>

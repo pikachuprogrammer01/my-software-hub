@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="198" viewBox="0 0 960 198" role="img" aria-labelledby="title desc">
+  <title id="title">网页表格采集与导出四步</title>
+  <desc id="desc">选择表格、配置列和采集范围、预览核对、选择格式导出并检查文件。</desc>
+  <rect width="960" height="198" rx="20" fill="#f5f8ff"/>
+  <text x="32" y="38" font-family="system-ui, sans-serif" font-size="21" font-weight="700" fill="#182b52">从网页到文件：按这四步走</text>
+  <g font-family="system-ui, sans-serif">
+    <rect x="32" y="58" width="205" height="102" rx="14" fill="#fff" stroke="#bfd0f5" stroke-width="2"/>
+    <circle cx="60" cy="86" r="17" fill="#2864dc"/><text x="60" y="92" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">1</text>
+    <text x="88" y="91" font-size="17" font-weight="700" fill="#182b52">选择表格</text>
+    <text x="52" y="126" font-size="14" fill="#455979">确认网页高亮对象</text>
+    <path d="M244 109h24m-8-8 8 8-8 8" fill="none" stroke="#7893c7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="273" y="58" width="205" height="102" rx="14" fill="#fff" stroke="#bfd0f5" stroke-width="2"/>
+    <circle cx="301" cy="86" r="17" fill="#2864dc"/><text x="301" y="92" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">2</text>
+    <text x="329" y="91" font-size="17" font-weight="700" fill="#182b52">配置列与范围</text>
+    <text x="293" y="126" font-size="14" fill="#455979">勾列、排顺序、选采集方式</text>
+    <path d="M485 109h24m-8-8 8 8-8 8" fill="none" stroke="#7893c7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="514" y="58" width="205" height="102" rx="14" fill="#fff" stroke="#bfd0f5" stroke-width="2"/>
+    <circle cx="542" cy="86" r="17" fill="#2864dc"/><text x="542" y="92" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">3</text>
+    <text x="570" y="91" font-size="17" font-weight="700" fill="#182b52">预览核对</text>
+    <text x="534" y="126" font-size="14" fill="#455979">看列名、样例与行数</text>
+    <path d="M726 109h24m-8-8 8 8-8 8" fill="none" stroke="#7893c7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="755" y="58" width="173" height="102" rx="14" fill="#fff" stroke="#bfd0f5" stroke-width="2"/>
+    <circle cx="783" cy="86" r="17" fill="#2864dc"/><text x="783" y="92" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">4</text>
+    <text x="811" y="91" font-size="17" font-weight="700" fill="#182b52">导出检查</text>
+    <text x="775" y="126" font-size="14" fill="#455979">选格式并打开文件核对</text>
+  </g>
+  <text x="480" y="185" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#70819f">流程示意 · 单页采集免费；翻页额度与计费以账户及任务规则为准</text>
+</svg>

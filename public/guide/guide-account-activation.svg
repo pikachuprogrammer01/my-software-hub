@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" role="img" aria-labelledby="title desc">
+  <title id="title">TableFlow Pro 在线订阅与离线激活</title>
+  <desc id="desc">在线方式付款并向开发者提供付款截图和设备码，取得激活码后输入；离线方式在目标设备生成申请，由管理员签发文件后本机导入；已有离线授权可在本机解绑后切换在线激活。</desc>
+  <rect width="960" height="340" rx="20" fill="#f5f8ff"/>
+  <text x="32" y="38" font-family="system-ui, sans-serif" font-size="21" font-weight="700" fill="#182b52">按设备是否能联网，选择对应授权流程</text>
+  <rect x="32" y="57" width="435" height="154" rx="14" fill="#fff" stroke="#bfd0f5" stroke-width="2"/>
+  <rect x="32" y="57" width="435" height="37" rx="14" fill="#e7efff"/>
+  <text x="52" y="82" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#182b52">在线订阅与激活</text>
+  <text x="55" y="121" font-family="system-ui, sans-serif" font-size="14" fill="#455979">① 管理页 → 订阅：扫码付款</text>
+  <text x="55" y="148" font-family="system-ui, sans-serif" font-size="14" fill="#455979">② 发付款截图 + 在线设备码给开发者</text>
+  <text x="55" y="175" font-family="system-ui, sans-serif" font-size="14" fill="#455979">③ 收到激活码后粘贴，核对账户状态</text>
+  <rect x="493" y="57" width="435" height="154" rx="14" fill="#fff" stroke="#bfd0f5" stroke-width="2"/>
+  <rect x="493" y="57" width="435" height="37" rx="14" fill="#e7efff"/>
+  <text x="513" y="82" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#182b52">完全离线授权</text>
+  <text x="516" y="121" font-family="system-ui, sans-serif" font-size="14" fill="#455979">① 目标设备生成加密申请 JSON</text>
+  <text x="516" y="148" font-family="system-ui, sans-serif" font-size="14" fill="#455979">② 管理员核对并签发 TFOL 授权文件</text>
+  <text x="516" y="175" font-family="system-ui, sans-serif" font-size="14" fill="#455979">③ 目标设备导入文件，本机验证激活</text>
+  <rect x="32" y="227" width="896" height="82" rx="12" fill="#fff7e6" stroke="#f0c36a" stroke-width="2"/>
+  <text x="52" y="250" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#7a4d00">已有离线 Pro，想改用在线授权？</text>
+  <text x="52" y="272" font-family="system-ui, sans-serif" font-size="14" fill="#6d5a36">订阅 →「切换为在线授权」→「解绑并继续」→ 本机解绑 → 输入 TF- 在线激活码</text>
+  <text x="52" y="294" font-family="system-ui, sans-serif" font-size="14" fill="#6d5a36">解绑无需联网，Pro 随即关闭；失败时先按提示核对，不清理扩展数据。</text>
+  <text x="480" y="330" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#70819f">流程示意 · 在线设备码只用于在线激活；离线申请 JSON 不是激活码</text>
+</svg>

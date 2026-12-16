@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" role="img" aria-labelledby="title desc">
+  <title id="title">TableFlow 安装与更新流程</title>
+  <desc id="desc">商店版点击安装即可使用并自动更新；压缩包版需解压固定目录，在扩展管理页加载；更新时覆盖原目录并重载扩展。</desc>
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #17233c; }
+      .muted { fill: #58667d; }
+      .small { font-size: 16px; }
+      .label { font-size: 18px; font-weight: 700; }
+      .head { font-size: 24px; font-weight: 700; }
+      .step { fill: #fff; stroke: #d7e2f0; stroke-width: 2; }
+      .store { fill: #eff6ff; stroke: #b9d5ff; stroke-width: 2; }
+      .zip { fill: #edf5ff; stroke: #4d83f3; stroke-width: 2; }
+      .line { stroke: #8ba4ca; stroke-width: 3; fill: none; }
+      .num { fill: #2863df; }
+      text[fill="#fff"] { fill: #fff; }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8ba4ca"/></marker>
+  </defs>
+  <rect width="1120" height="560" rx="24" fill="#f7f9fd"/>
+  <text x="40" y="48" class="head">先按安装来源选路径</text>
+  <rect x="40" y="74" width="320" height="104" rx="16" class="store"/>
+  <text x="64" y="112" class="label">Chrome / Edge 商店</text>
+  <text x="64" y="145" class="small muted">点「添加 / 获取」→ 打开扩展图标</text>
+  <rect x="400" y="74" width="320" height="104" rx="16" class="store"/>
+  <text x="424" y="112" class="label">其他 Chromium 浏览器</text>
+  <text x="424" y="145" class="small muted">下载最新版 ZIP → 解压到固定目录</text>
+  <rect x="760" y="74" width="320" height="104" rx="16" class="store"/>
+  <text x="784" y="112" class="label">第一次验证</text>
+  <text x="784" y="145" class="small muted">打开含表格的网页 → 扫描并试采</text>
+  <text x="40" y="234" class="head">压缩包安装</text>
+  <g>
+    <rect x="40" y="264" width="240" height="112" rx="16" class="step"/>
+    <circle cx="70" cy="294" r="18" class="num"/><text x="70" y="300" text-anchor="middle" font-size="16" fill="#fff">1</text>
+    <text x="98" y="300" class="label">解压 ZIP</text>
+    <text x="62" y="340" class="small muted">后续更新沿用这个目录</text>
+    <rect x="320" y="264" width="240" height="112" rx="16" class="step"/>
+    <circle cx="350" cy="294" r="18" class="num"/><text x="350" y="300" text-anchor="middle" font-size="16" fill="#fff">2</text>
+    <text x="378" y="300" class="label">打开扩展管理页</text>
+    <text x="342" y="331" class="small muted">地址栏输入</text>
+    <text x="342" y="356" class="small muted">chrome://extensions/</text>
+    <rect x="600" y="264" width="240" height="112" rx="16" class="step"/>
+    <circle cx="630" cy="294" r="18" class="num"/><text x="630" y="300" text-anchor="middle" font-size="16" fill="#fff">3</text>
+    <text x="658" y="300" class="label">开启开发者模式</text>
+    <text x="622" y="331" class="small muted">再点「加载已解压的</text>
+    <text x="622" y="356" class="small muted">扩展程序」</text>
+    <rect x="880" y="264" width="200" height="112" rx="16" class="zip"/>
+    <circle cx="910" cy="294" r="18" class="num"/><text x="910" y="300" text-anchor="middle" font-size="16" fill="#fff">4</text>
+    <text x="938" y="300" class="label">选择目录</text>
+    <text x="902" y="331" class="label">dist-chrome/</text>
+    <text x="902" y="356" class="small muted">内含 manifest.json</text>
+  </g>
+  <path d="M280 320H310" class="line" marker-end="url(#arrow)"/>
+  <path d="M560 320H590" class="line" marker-end="url(#arrow)"/>
+  <path d="M840 320H870" class="line" marker-end="url(#arrow)"/>
+  <rect x="40" y="414" width="1040" height="104" rx="16" fill="#fff7e8" stroke="#f0d49a" stroke-width="2"/>
+  <text x="64" y="452" class="label">压缩包更新：下载新 ZIP → 覆盖原目录 → 在扩展管理页点刷新 ⟳ → 刷新业务网页</text>
+  <text x="64" y="486" class="small muted">商店版由浏览器自动更新；更新压缩包时不要先卸载，以保留同一扩展身份与本地任务。</text>
+</svg>
